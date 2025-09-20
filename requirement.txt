@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+pymongo
+bcrypt
+plotly
+scikit-learn
+torch
+torchvision
+shap
+lime
+tensorflow
+nltk
+pillow
+matplotlib
+seaborn
